@@ -18,4 +18,4 @@ The two commented capacity tests are meant to be run separately and produce erro
 03_demo_queries.sql shows who is booked and how many places are available. It also demonstrates how to add, change, and cancel a booking, and includes two tests for the four-place limit.
 
 ## Video demonstration
-
+https://gismauniversity-my.sharepoint.com/:v:/g/personal/mel_chivulele_gisma-student_com/IQDHymu-Jk5fSr0_RuFwl3LkAX91bo4kf2og_s31vj0JgmE?e=rL7lKu
